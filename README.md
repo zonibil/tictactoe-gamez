@@ -29,3 +29,16 @@ Alternatively, with `ANDROID_HOME` set to your Android SDK directory, run:
 ```
 
 The debug APK is written to `app/build/outputs/apk/debug/`.
+
+## Download on an Android phone
+
+1. Sign in to GitHub in your phone's browser and open the
+   [Actions page](https://github.com/zonibil/tictactoe-gamez/actions).
+2. Select a successful **Build Android APK** run for the branch you want.
+   The workflow runs on pushes and pull requests; after it is on the default
+   branch, it can also be started from the Actions page with **Run workflow**.
+3. Under **Artifacts**, download **tic-tac-toe-debug-apk**. GitHub provides
+   this as a ZIP file and artifacts expire, so use a recent successful run.
+4. Open your phone's Files app, extract the ZIP, and tap the APK to install it.
+   If prompted, allow your Files app to install unknown apps. The debug APK is
+   for testing, not a Play Store release.
